@@ -3,13 +3,6 @@ description: Ask for a change in behavior or a new capability.
 labels: [enhancement]
 body:
   - type: textarea
-    id: problem
-    attributes:
-      label: Problem
-      description: What can you not do today, and why does it matter?
-    validations:
-      required: true
-  - type: textarea
     id: proposal
     attributes:
       label: Proposed change
@@ -21,5 +14,4 @@ body:
     attributes:
       label: AI assistance
       options:
-        - label: I reviewed and edited this request myself. If an AI tool helped write it, I say so above.
-          required: true
+        - label: An AI tool helped write this request.
