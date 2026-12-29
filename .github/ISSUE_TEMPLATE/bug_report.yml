@@ -3,24 +3,29 @@ description: Something does not work as documented.
 labels: [bug]
 body:
   - type: textarea
-    id: what
+    id: description
     attributes:
-      label: What happened, and what did you expect?
+      label: Description
+      description: What is the problem?
     validations:
       required: true
   - type: textarea
-    id: repro
+    id: reproducer
     attributes:
-      label: Steps to reproduce
-      description: Minimal steps, run against the default branch.
-    validations:
-      required: true
+      label: Reproducer
+      description: Steps to reproduce.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
   - type: input
     id: version
     attributes:
       label: Version or commit
-    validations:
-      required: true
   - type: textarea
     id: env
     attributes:
@@ -31,5 +36,4 @@ body:
     attributes:
       label: AI assistance
       options:
-        - label: I checked every claim in this report myself. If an AI tool helped write it, I say so above.
-          required: true
+        - label: An AI tool helped write this report.
